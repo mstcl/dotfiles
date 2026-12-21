@@ -11,6 +11,7 @@ window-rule {
 	match app-id="mycopunk.exe"
 	match app-id="mewgenics.exe"
 	match app-id="risk of rain 2.exe"
+	match app-id="Blasphemous.x86_64"
 	match app-id="monsterhunterworld.exe"
 	match app-id="b1-win64-shipping.exe"
 	match app-id="Slay the Spire 2"

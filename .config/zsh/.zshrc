@@ -358,22 +358,8 @@ source $XDG_CONFIG_HOME/zsh/p10k.zsh
 # :: activate mise
 eval "$(mise activate zsh)"
 
-# :: histdb zsh-autosuggestions integration
-_zsh_autosuggest_strategy_histdb_top() {
-	local query="
-        select commands.argv from history
-        left join commands on history.command_id = commands.rowid
-        where commands.argv LIKE '$(sql_escape $1)%'
-        group by commands.argv
-		order by count(*) desc, max(history.start_time) desc
-        limit 1
-    "
-	suggestion=$(_histdb_query "$query")
-}
-
 # :: plugins configuration
 ZSH_AUTOSUGGEST_MANUAL_REBIND=1
-ZSH_AUTOSUGGEST_STRATEGY=histdb_top
 ZSH_AUTOSUGGEST_ACCEPT_WIDGETS=(end-of-line) # accept with EOL (Ctrl-E)
 ZSH_AUTOSUGGEST_PARTIAL_ACCEPT_WIDGETS=(
 	forward-word
@@ -401,8 +387,6 @@ fi
 
 HISTDB_FZF_DEFAULT_MODE="everywhere"
 
-bindkey '^R' histdb-fzf-widget
-
 # :: load plugins
 zsh-defer source /etc/grc.zsh
 zsh-defer source $XDG_DATA_HOME/zsh/plugins/zsh-autopair/autopair.zsh
@@ -411,12 +395,11 @@ zsh-defer source $XDG_DATA_HOME/zsh/plugins/fzf-tab/fzf-tab.zsh
 zsh-defer source $XDG_DATA_HOME/zsh/plugins/fzf-tab-source/*.plugin.zsh
 zsh-defer source $XDG_DATA_HOME/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 zsh-defer source $XDG_DATA_HOME/zsh/plugins/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh
-zsh-defer source $XDG_DATA_HOME/zsh/plugins/zsh-histdb/sqlite-history.zsh
-zsh-defer source $XDG_DATA_HOME/zsh/plugins/zsh-histdb-fzf/fzf-histdb.zsh
 
 # :: other stuff
 eval "$(zoxide init zsh)"
 eval "$(direnv hook zsh)"
+eval "$(atuin init zsh)"
 export GPG_TTY=$(tty)
 
 # :: tidy up

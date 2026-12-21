@@ -12,15 +12,15 @@ mkdir -p "$SRC_DIR"
 chmod 755 "$SRC_DIR"
 
 # Download DMG file
-# echo "Downloading SF Pro DMG..."
-# curl -s -L "https://devimages-cdn.apple.com/design/resources/download/SF-Pro.dmg" \
-# 	-o "${SRC_DIR}/SF-Pro.dmg"
-#
-# if [ ! -f "${SRC_DIR}/SF-Pro.dmg" ]; then
-# 	echo "Error: Failed to download SF Pro DMG"
-# 	exit 1
-# fi
-#
+echo "Downloading SF Pro DMG..."
+curl -s -L "https://devimages-cdn.apple.com/design/resources/download/SF-Pro.dmg" \
+	-o "${SRC_DIR}/SF-Pro.dmg"
+
+if [ ! -f "${SRC_DIR}/SF-Pro.dmg" ]; then
+	echo "Error: Failed to download SF Pro DMG"
+	exit 1
+fi
+
 # Extract DMG file
 echo "Extracting DMG file..."
 

@@ -117,6 +117,7 @@ shellcheck = "latest"
 "pipx:yamllint" = "latest"
 "pipx:codespell" = "latest"
 "pipx:pyrefly" = "latest"
+atuin = "latest"
 
 [env]
 DOTFILES = "{{env.HOME}}/dotfiles"
