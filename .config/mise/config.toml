@@ -121,6 +121,7 @@ atuin = "latest"
 
 [env]
 DOTFILES = "{{env.HOME}}/dotfiles"
+XDG_DATA_HOME = "{{env.HOME}}/.local/share"
 _.python.venv = { path = "{{env.HOME}}/.venv/default", create = true }
 
 [tasks."python:sync"]

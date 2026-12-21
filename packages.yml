@@ -26,11 +26,12 @@ packages:
   - gtk2
   - gtk3
   - gtk4
+  - greetd
   - gnome-settings-daemon # gtk helper
-  - dms-shell
-  - greetd-dms-greeter-bin # aur only
+  - dux-shell
+  - dux-greeter # aur only
   - quickshell
-  - dgop
+  - dux-gop
   - matugen
 
   # :: graphical applications / utilities

@@ -34,7 +34,7 @@ setup_symlinks() {
 	ln -sfn "${DOTFILES_DIR}/.config/opencode/agents" "${XDG_CONFIG_HOME}/opencode/agents" || true
 	ln -sfn "${DOTFILES_DIR}/.config/opencode/opencode.jsonc" "${XDG_CONFIG_HOME}/opencode/opencode.jsonc" || true
 	ln -sfn "${DOTFILES_DIR}/.config/opencode/tui.jsonc" "${XDG_CONFIG_HOME}/opencode/tui.jsonc" || true
-	ln -sfn "/hades/pictures/screenshots" "${HOME}/pictures/screenshots" || true
+	# ln -sfn "/hades/pictures/screenshots" "${HOME}/pictures/screenshots" || true
 	echo "[INFO] special symlink completed"
 
 	# :: config symlinks
@@ -48,8 +48,8 @@ setup_symlinks() {
 	ln -sfn "${DOTFILES_DIR}/.config/npm" "${XDG_CONFIG_HOME}/npm" || true
 	ln -sfn "${DOTFILES_DIR}/.config/yamlfmt" "${XDG_CONFIG_HOME}/yamlfmt" || true
 	ln -sfn "${DOTFILES_DIR}/.config/sway" "${XDG_CONFIG_HOME}/sway" || true
-	ln -sfn "${DOTFILES_DIR}/.config/gtk-3.0" "${XDG_CONFIG_HOME}/gtk-3.0" || true
-	ln -sfn "${DOTFILES_DIR}/.config/gtk-4.0" "${XDG_CONFIG_HOME}/gtk-4.0" || true
+	# ln -sfn "${DOTFILES_DIR}/.config/gtk-3.0" "${XDG_CONFIG_HOME}/gtk-3.0" || true
+	# ln -sfn "${DOTFILES_DIR}/.config/gtk-4.0" "${XDG_CONFIG_HOME}/gtk-4.0" || true
 	ln -sfn "${DOTFILES_DIR}/.config/environment.d" "${XDG_CONFIG_HOME}/environment.d" || true
 	ln -sfn "${DOTFILES_DIR}/.config/jj" "${XDG_CONFIG_HOME}/jj" || true
 	ln -sfn "${DOTFILES_DIR}/.config/mise" "${XDG_CONFIG_HOME}/mise" || true

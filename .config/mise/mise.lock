@@ -618,25 +618,21 @@ backend = "github:tree-sitter/tree-sitter"
 checksum = "sha256:ff1b7f9863f2faafd78dc0e66d902ee85b37f709b314b22c009f51caf233eebd"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.26.11/tree-sitter-cli-linux-x64.zip"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/474307028"
-provenance = "github-attestations"
 
 [tools."github:tree-sitter/tree-sitter"."platforms.linux-x64-baseline"]
 checksum = "sha256:ff1b7f9863f2faafd78dc0e66d902ee85b37f709b314b22c009f51caf233eebd"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.26.11/tree-sitter-cli-linux-x64.zip"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/474307028"
-provenance = "github-attestations"
 
 [tools."github:tree-sitter/tree-sitter"."platforms.linux-x64-musl"]
 checksum = "sha256:ff1b7f9863f2faafd78dc0e66d902ee85b37f709b314b22c009f51caf233eebd"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.26.11/tree-sitter-cli-linux-x64.zip"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/474307028"
-provenance = "github-attestations"
 
 [tools."github:tree-sitter/tree-sitter"."platforms.linux-x64-musl-baseline"]
 checksum = "sha256:ff1b7f9863f2faafd78dc0e66d902ee85b37f709b314b22c009f51caf233eebd"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.26.11/tree-sitter-cli-linux-x64.zip"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/474307028"
-provenance = "github-attestations"
 
 [[tools.gitleaks]]
 version = "8.30.1"
@@ -1212,22 +1208,18 @@ backend = "aqua:getsops/sops"
 [tools.sops."platforms.linux-x64"]
 checksum = "sha256:e5bec3346a873ae91d871550f3e698c1aad962aff462a080e40f25fde17fef6b"
 url = "https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.amd64"
-provenance = "slsa"
 
 [tools.sops."platforms.linux-x64-baseline"]
 checksum = "sha256:e5bec3346a873ae91d871550f3e698c1aad962aff462a080e40f25fde17fef6b"
 url = "https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.amd64"
-provenance = "slsa"
 
 [tools.sops."platforms.linux-x64-musl"]
 checksum = "sha256:e5bec3346a873ae91d871550f3e698c1aad962aff462a080e40f25fde17fef6b"
 url = "https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.amd64"
-provenance = "slsa"
 
 [tools.sops."platforms.linux-x64-musl-baseline"]
 checksum = "sha256:e5bec3346a873ae91d871550f3e698c1aad962aff462a080e40f25fde17fef6b"
 url = "https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.amd64"
-provenance = "slsa"
 
 [[tools.sqlc]]
 version = "1.31.1"
@@ -1340,22 +1332,18 @@ backend = "aqua:aquasecurity/trivy"
 [tools.trivy."platforms.linux-x64"]
 checksum = "sha256:bbb64b9695866ce4a7a8f5c9592002c5961cab378577fa3f8a040df362b9b2ea"
 url = "https://github.com/aquasecurity/trivy/releases/download/v0.72.0/trivy_0.72.0_Linux-64bit.tar.gz"
-provenance = "cosign"
 
 [tools.trivy."platforms.linux-x64-baseline"]
 checksum = "sha256:bbb64b9695866ce4a7a8f5c9592002c5961cab378577fa3f8a040df362b9b2ea"
 url = "https://github.com/aquasecurity/trivy/releases/download/v0.72.0/trivy_0.72.0_Linux-64bit.tar.gz"
-provenance = "cosign"
 
 [tools.trivy."platforms.linux-x64-musl"]
 checksum = "sha256:bbb64b9695866ce4a7a8f5c9592002c5961cab378577fa3f8a040df362b9b2ea"
 url = "https://github.com/aquasecurity/trivy/releases/download/v0.72.0/trivy_0.72.0_Linux-64bit.tar.gz"
-provenance = "cosign"
 
 [tools.trivy."platforms.linux-x64-musl-baseline"]
 checksum = "sha256:bbb64b9695866ce4a7a8f5c9592002c5961cab378577fa3f8a040df362b9b2ea"
 url = "https://github.com/aquasecurity/trivy/releases/download/v0.72.0/trivy_0.72.0_Linux-64bit.tar.gz"
-provenance = "cosign"
 
 [[tools.ty]]
 version = "0.0.65"
