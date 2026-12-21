@@ -17,7 +17,8 @@ setup_directories() {
 	mkdir -p "${HOME}/documents"
 	mkdir -p "${HOME}/certs"
 	mkdir -p "${HOME}/secret"
-	mkdir -p "${HOME}/opencode"
+	mkdir -p "${XDG_CONFIG_HOME}/opencode"
+	mkdir -p "${XDG_CONFIG_HOME}/atuin"
 	echo "[INFO] directories setup completed"
 }
 
@@ -28,6 +29,7 @@ setup_symlinks() {
 	ln -sfn "${DOTFILES_DIR}/.config/zsh/.zshenv" "${HOME}/.zshenv" || true
 	ln -sfn "${DOTFILES_DIR}/.config/zsh" "${XDG_CONFIG_HOME}/zsh" || true
 	ln -sfn "${DOTFILES_DIR}/.config/systemd" "${XDG_CONFIG_HOME}/systemd" || true
+	ln -sfn "${DOTFILES_DIR}/.config/atuin/config.toml" "${XDG_CONFIG_HOME}/atuin/config.toml" || true
 	ln -sfn "${DOTFILES_DIR}/.config/opencode/themes" "${XDG_CONFIG_HOME}/opencode/themes" || true
 	ln -sfn "${DOTFILES_DIR}/.config/opencode/agents" "${XDG_CONFIG_HOME}/opencode/agents" || true
 	ln -sfn "${DOTFILES_DIR}/.config/opencode/opencode.jsonc" "${XDG_CONFIG_HOME}/opencode/opencode.jsonc" || true
@@ -97,6 +99,7 @@ setup_mise_tools() {
 	eval "$(mise activate bash)"
 	mise install -qy --silent 2>/dev/null
 	mise run -q --silent python:sync 1>/dev/null
+	mise run -q --silent zsh:plugins 1>/dev/null
 	mise run -q --silent zsh:setup 1>/dev/null
 	echo "[INFO] mise setup completed"
 }
