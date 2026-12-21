@@ -21,3 +21,23 @@ window-rule {
     tiled-state true
     draw-border-with-background false
 }
+
+layer-rule {
+    exclude namespace="^dms:bar$"
+    exclude namespace="^dms:dankisland$"
+    background-effect {
+        xray false
+    }
+}
+
+window-rule {
+    match app-id="^(dev.duxlabs.shell|com.danklinux.dms|dev.duxlabs.files|dev.duxlabs.calendar)$"
+    background-effect {
+        xray false
+    }
+}
+
+layer-rule {
+    match namespace="^dms:notification-popup$"
+    block-out-from "screencast"
+}
