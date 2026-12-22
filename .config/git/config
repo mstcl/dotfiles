@@ -20,10 +20,10 @@
 [status]
 	branch = true
 [commit]
-	gpgsign = true
+	gpgsign = false
 [tag]
 	sort = -version:refname
-	gpgSign = true
+	gpgSign = false
 [branch]
 	sort = -committerdate
 [push]

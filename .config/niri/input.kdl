@@ -1,5 +1,10 @@
 input {
-	keyboard { xkb { layout "us"; }; }
+	keyboard {
+		xkb {
+		options "caps:escape";
+		layout "us";
+	};
+	}
 	touchpad { tap; scroll-method "two-finger"; disabled-on-external-mouse; }
 	mouse { accel-speed 0.0; accel-profile "flat"; }
 	trackpoint {}
