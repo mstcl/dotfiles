@@ -62,6 +62,7 @@ packages:
   - mpv # media player
   - mpv-mpris # media player
   - easyeffects # sound i/o effects
+  - lsp-plugins-lv2
   - pavucontrol # graphical volume control
   - pipewire
   - pipewire-alsa
