@@ -111,6 +111,7 @@ packages:
   - gvfs # for nautilus
   # - openrgb-bin # for controlling rgb
   # - opentabletdriver # for tablets
+  # - hid-tools # for touchpads
 
   # :: locale support
   # - fcitx5-qt # input
