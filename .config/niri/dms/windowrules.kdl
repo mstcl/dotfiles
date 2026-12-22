@@ -1,107 +1,116 @@
-layer-rule {
-	match namespace="^quickshell$"
-	place-within-backdrop true
+// DMS Window Rules - Managed by Dux Modular Shell
+// Do not edit manually - changes may be overwritten
+
+// @id=dms_rule_0 @name=
+window-rule {
+    match title="^Kingdom Come: Deliverance$"
+    match app-id="Hollow Knight Silksong"
+    match app-id="Against the Storm"
+    match app-id="aimlab_tb"
+    match app-id="mycopunk.exe"
+    match app-id="mewgenics.exe"
+    match app-id="risk of rain 2.exe"
+    match app-id="Blasphemous.x86_64"
+    match app-id="monsterhunterworld.exe"
+    match app-id="b1-win64-shipping.exe"
+    match app-id="Slay the Spire 2"
+    match app-id="^steam_app_\\S+$"
+    match title="STRAFTAT"
+    match title="WallWorld"
+    match title="^Sekiro$"
+    match title="^Red Dead Redemption 2$"
+    open-floating false
+    open-maximized true
+    open-maximized-to-edges true
+    open-fullscreen true
+    variable-refresh-rate true
 }
 
+// @id=dms_rule_1 @name=
 window-rule {
-	match title="^Kingdom Come: Deliverance$"
-	match app-id="Hollow Knight Silksong"
-	match app-id="Against the Storm"
-	match app-id="aimlab_tb"
-	match app-id="mycopunk.exe"
-	match app-id="mewgenics.exe"
-	match app-id="risk of rain 2.exe"
-	match app-id="Blasphemous.x86_64"
-	match app-id="monsterhunterworld.exe"
-	match app-id="b1-win64-shipping.exe"
-	match app-id="Slay the Spire 2"
-	match app-id=r#"^steam_app_\S+$"#
-	match title="STRAFTAT"
-	match title="WallWorld"
-	match title=r#"^Sekiro$"#
-	match title=r#"^Red Dead Redemption 2$"#
-
-	variable-refresh-rate true
-	open-maximized true
-	open-floating false
-	open-fullscreen true
-	open-maximized-to-edges true
+    match app-id="^org\\.gnome\\."
+    geometry-corner-radius 12
+    clip-to-geometry true
 }
 
+// @id=dms_rule_2 @name=
 window-rule {
-	match app-id=r#"^org\.gnome\."#
-
-	geometry-corner-radius 12
-	clip-to-geometry true
+    match app-id="Alacritty"
+    open-maximized false
+    default-column-display "tabbed"
 }
 
+// @id=dms_rule_3 @name=
 window-rule {
-	match app-id="Alacritty"
-
-	default-column-display "tabbed"
-	open-maximized false
+    match app-id="feishin"
+    open-maximized true
+    default-column-width { proportion 1.0; }
 }
 
+// @id=dms_rule_4 @name=
 window-rule {
-	match app-id="feishin"
-
-	open-maximized true
-	default-column-width { proportion 1.0; }
+    match app-id="qalculate-gtk"
+    open-maximized false
+    min-width 200
+    max-width 200
 }
 
+// @id=dms_rule_5 @name=
 window-rule {
-	match app-id="qalculate-gtk"
-
-	open-maximized false
-	min-width 200
-	max-width 200
+    match app-id="dialog"
+    match app-id="popup"
+    match app-id="task_dialog"
+    match app-id="file-roller"
+    match app-id="blueman-manager"
+    match app-id="xdg-desktop-portal-gtk"
+    match app-id="pinentry"
+    match title="Copying"
+    match title="Progress"
+    match title="Moving"
+    match title="Properties"
+    match title="Downlaods"
+    match title="Confirm"
+    match title="Authentication Required"
+    match title="Notice"
+    match title="Error"
+    match title="Warning"
+    match app-id="pavucontrol"
+    match title="Friends List"
+    match app-id="^org\\.gnome\\.Nautilus$"
+    match app-id="^xdg-desktop-portal$"
+    match app-id="firefox$" title="^Picture-in-Picture$"
+    match app-id="org.quickshell$"
+    open-floating true
+    open-maximized false
 }
 
+// @id=dms_rule_6 @name=
 window-rule {
-	match app-id="dialog"
-	match app-id="popup"
-	match app-id="task_dialog"
-	match app-id="file-roller"
-	match app-id="blueman-manager"
-	match app-id="xdg-desktop-portal-gtk"
-	match app-id="pinentry"
-	match title="Copying"
-	match title="Progress"
-	match title="Moving"
-	match title="Properties"
-	match title="Downlaods"
-	match title="Confirm"
-	match title="Authentication Required"
-	match title="Notice"
-	match title="Error"
-	match title="Warning"
-	match app-id="pavucontrol"
-	match title="Friends List"
-	match app-id=r#"^org\.gnome\.Nautilus$"#
-	match app-id=r#"^xdg-desktop-portal$"#
-	match app-id=r#"firefox$"# title="^Picture-in-Picture$"
-	match app-id=r#"org.quickshell$"#
-
-	open-maximized false
-	open-floating true
+    match app-id="steam" title="Steam Games List"
+    open-floating false
+    max-width 430
 }
 
+// @id=dms_rule_7 @name=
 window-rule {
-	match app-id="steam" title="Steam Games List"
-
-	max-width 430
-	open-floating false
+    match app-id="launcher"
+    open-floating true
+    open-maximized false
+    default-column-width { proportion 0.3; }
+    min-width 500
+    max-width 500
+    min-height 900
+    max-height 900
 }
 
+// @id=dms-floating-windows @name=DMS Floating Windows
 window-rule {
-	match app-id="launcher"
+    match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
+    open-floating true
+}
 
-	open-maximized false
-	open-floating true
-	min-width 500
-	max-width 500
-	min-height 900
-	max-height 900
-
-	default-column-width { proportion 0.3; }
+// @id=dms-window-opaque @name=DMS Window Opaque
+window-rule {
+    match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
+    opacity 1.00
 }
