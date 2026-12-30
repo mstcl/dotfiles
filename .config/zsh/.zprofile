@@ -12,6 +12,7 @@ export RUSTUP_HOME="$XDG_DATA_HOME/rustup"
 export GOPATH="$XDG_DATA_HOME/go"
 export CARGO_HOME="$XDG_DATA_HOME/cargo"
 export OPENCODE_EXPERIMENTAL_LSP_TOOL=true
+export RIPGREP_CONFIG_PATH="$HOME/.ripgreprc"
 
 export MISE_AQUA_GITHUB_ATTESTATIONS=false
 export MISE_AQUA_COSIGN=false
