@@ -4,6 +4,6 @@
 // ! PLACE YOUR CUSTOM CONFIGURATION ELSEWHERE !
 
 cursor {
-    xcursor-theme "default"
-    xcursor-size 32
+    xcursor-theme "Adwaita"
+    xcursor-size 36
 }
