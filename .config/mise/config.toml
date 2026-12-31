@@ -34,7 +34,7 @@ usage = "latest"
 # :: toolchains
 bun = "latest"
 go = "1.26"
-node = "26"
+node = "24"
 python = "3.14"
 rust = { version = "latest", profile = "minimal" }
 lua = "5.5"
