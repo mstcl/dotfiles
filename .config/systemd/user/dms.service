@@ -10,7 +10,6 @@ BusName=org.freedesktop.Notifications
 ExecStart=/usr/bin/dms run --session
 ExecReload=/usr/bin/pkill -USR1 -x dms
 Environment="QS_ICON_THEME=Papirus-Dark"
-Environment=DMS_SHELL_DIR=%h/.config/dms/shell/stable
 Restart=always
 RestartSec=2
 TimeoutStopSec=10

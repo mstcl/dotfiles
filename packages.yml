@@ -113,6 +113,10 @@ packages:
   # - opentabletdriver # for tablets
   - coolercontrol
   - lact
+  - occt
+  # - turbostat
+  - bluez
+  - bluez-utils
 
   # :: locale support
   # - fcitx5-qt # input
