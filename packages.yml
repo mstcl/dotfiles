@@ -117,6 +117,7 @@ packages:
   # - turbostat
   - bluez
   - bluez-utils
+  - fwupd
 
   # :: locale support
   # - fcitx5-qt # input
