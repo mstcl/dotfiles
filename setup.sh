@@ -41,6 +41,7 @@ setup_symlinks() {
 	ln -sfn "${DOTFILES_DIR}/.config/X11" "${XDG_CONFIG_HOME}/X11" || true
 	ln -sfn "${DOTFILES_DIR}/.config/foot" "${XDG_CONFIG_HOME}/foot" || true
 	ln -sfn "${DOTFILES_DIR}/.config/bat" "${XDG_CONFIG_HOME}/bat" || true
+	ln -sfn "${DOTFILES_DIR}/.config/MangoHud" "${XDG_CONFIG_HOME}/MangoHud" || true
 	ln -sfn "${DOTFILES_DIR}/.config/fd" "${XDG_CONFIG_HOME}/fd" || true
 	ln -sfn "${DOTFILES_DIR}/.config/fontconfig" "${XDG_CONFIG_HOME}/fontconfig" || true
 	ln -sfn "${DOTFILES_DIR}/.config/git" "${XDG_CONFIG_HOME}/git" || true
