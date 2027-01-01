@@ -109,8 +109,10 @@ packages:
   # - intel-media-driver # hardware video acceleration (INTEL)
   - i2c-tools # hardware detector
   - gvfs # for nautilus
-  # - openrgb-bin # for controlling rgb
+  - openrgb # for controlling rgb
   # - opentabletdriver # for tablets
+  - coolercontrol
+  - lact
 
   # :: locale support
   # - fcitx5-qt # input
